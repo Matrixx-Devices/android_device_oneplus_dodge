@@ -14,6 +14,15 @@ $(call inherit-product, device/oneplus/dodge/device.mk)
 # Inherit some common Lineage stuff.
 $(call inherit-product, vendor/lineage/config/common_full_phone.mk)
 
+#Matrixx Stuff
+WITH_GMS := true
+WITH_QS := true
+TARGET_SUPPORTS_GSUITE := true
+TARGET_HAS_UDFPS := true
+MATRIXX_BUILD_TYPE := Official
+TARGET_SUPPORTS_QUICK_TAP := true
+TARGET_FACE_UNLOCK_SUPPORTED := true
+
 PRODUCT_NAME := lineage_dodge
 PRODUCT_DEVICE := dodge
 PRODUCT_MANUFACTURER := OnePlus
